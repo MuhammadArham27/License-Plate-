@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated files
+uploads/
+outputs/
+*.log
+*.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
