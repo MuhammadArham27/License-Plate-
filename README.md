@@ -26,7 +26,7 @@ PlateVision is a computer vision web application that detects vehicle license pl
 
 ## Demo
 
-![PlateVision dashboard showing successful synthetic plate recognition]
+
 
 <div align="center">
 
