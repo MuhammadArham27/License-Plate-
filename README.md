@@ -1,24 +1,3 @@
-<div align="center">
-
-# PlateVision
-
-### Automatic Number Plate Recognition
-
-**From vehicle image to readable registration number.**
-
-![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Tesseract](https://img.shields.io/badge/Tesseract-OCR-2088A0?style=for-the-badge)
-
-![Status](https://img.shields.io/badge/Status-Fully%20functional-2EA043?style=flat-square)
-![Testing](https://img.shields.io/badge/Testing-All%20listed%20checks%20passed-2EA043?style=flat-square)
-![Processing](https://img.shields.io/badge/Processing-Local-0D9488?style=flat-square)
-![Project](https://img.shields.io/badge/Project-Computer%20Science-64748B?style=flat-square)
-
-[Demo](#demo) · [Features](#features) · [Architecture](#architecture) · [Quick start](#quick-start) · [Testing](#testing)
-
-</div>
 
 ---
 
