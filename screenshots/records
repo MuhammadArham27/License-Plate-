@@ -1,0 +1,6 @@
+Number Plate,OCR Confidence,Format,Processing Time (ms),Record Type
+TS09AB1234,83.4%,Indian,1264,Observed demo
+AP28CD5678,91.2%,Indian,1085,Synthetic sample
+MH12EF9012,94.5%,Indian,982,Synthetic sample
+KA05GH3456,88.7%,Indian,1150,Synthetic sample
+DL01JK7890,96.1%,Indian,875,Synthetic sample
