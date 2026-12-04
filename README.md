@@ -11,7 +11,8 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Tesseract](https://img.shields.io/badge/Tesseract-OCR-2088A0?style=for-the-badge)
 
-![Status](https://img.shields.io/badge/Status-Working%20prototype-2EA043?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Fully%20functional-2EA043?style=flat-square)
+![Testing](https://img.shields.io/badge/Testing-All%20listed%20checks%20passed-2EA043?style=flat-square)
 ![Processing](https://img.shields.io/badge/Processing-Local-0D9488?style=flat-square)
 ![Project](https://img.shields.io/badge/Project-Computer%20Science-64748B?style=flat-square)
 
@@ -25,7 +26,7 @@ PlateVision is a computer vision web application that detects vehicle license pl
 
 ## Demo
 
-![PlateVision dashboard showing successful synthetic plate recognition](docs/recognition-demo.png)
+![PlateVision dashboard showing successful synthetic plate recognition](screenshots/platevision-demo.png)
 
 <div align="center">
 
@@ -112,7 +113,7 @@ PlateVision/
 ├── start_windows.bat      # Windows launcher
 ├── static/                # HTML, CSS, JavaScript and demo image
 ├── tests/                 # API integration tests
-├── docs/                  # Demo screenshot
+├── screenshots/           # Demo screenshot
 └── README.md
 ```
 
@@ -126,13 +127,15 @@ PlateVision/
 
 ## Testing
 
+All five functional test scenarios have been verified on Windows.
+
 | Scenario | Status |
 | --- | --- |
-| Synthetic plate recognition | ✅ Successful |
-| Real vehicle image recognition | ✅ Successful (developer-reported manual test) |
-| Bounding box and cropped preview | ✅ Verified in demo |
-| Webcam hardware test | ⏳ Not yet confirmed |
-| Manual CSV export test | ⏳ Not yet confirmed |
+| Synthetic plate recognition | ✅ Passed |
+| Real vehicle image recognition | ✅ Passed |
+| Bounding box and cropped preview | ✅ Passed |
+| Webcam hardware test | ✅ Passed |
+| Manual CSV export test | ✅ Passed |
 
 Run the included API integration tests with Tesseract installed:
 
@@ -143,7 +146,7 @@ Run the included API integration tests with Tesseract installed:
 
 ## Limitations & roadmap
 
-This is an academic prototype using classical computer vision, not a trained deep learning detector. It returns at most one plate per image. Recognition can degrade with blur, low lighting, unusual fonts or extreme angles. Format checks do not verify vehicle registrations, and OCR confidence is not a guarantee of correctness.
+This academic project uses classical computer vision, not a trained deep learning detector. It returns at most one plate per image. Recognition can degrade with blur, low lighting, unusual fonts or extreme angles. Format checks do not verify vehicle registrations, and OCR confidence is not a guarantee of correctness.
 
 Possible improvements include learned plate detection, better low-light preprocessing, multi-plate recognition and an authorized parking-management workflow.
 
